@@ -79,15 +79,16 @@ python tools/make_notebooks.py
 python -m pytest
 ```
 
-## How the code was written
+## Use of AI
 
-The code was written through a code-by-intent process: the author defined what
-each function does, its conventions and its tests, and directed and reviewed
-the work; an AI assistant (Claude, Anthropic) wrote the code and the
-documentation. The results are checked by automatic tests. The author decided
-and reviewed all of its content; as stated in the license, it is provided as
-is, without warranty or liability. It may still contain mistakes; please
-report them to the author.
+**AI use: code-by-intent (<https://doi.org/10.5281/zenodo.24626373>)**
+
+AI assistant: Claude (Anthropic). Under the direction and review of the
+author, it wrote the code and the documentation. The results are checked by
+automatic tests.
+
+As stated in the license, the library is provided as is, without warranty or
+liability. It may still contain mistakes; please report them to the author.
 
 ## References
 

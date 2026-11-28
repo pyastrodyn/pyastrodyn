@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.3
+
+- README: the use of AI is now disclosed with the line "AI use: code-by-intent" and the DOI of the note that describes it (https://doi.org/10.5281/zenodo.24626373).
+- No change of the code.
+
 ## 0.0.2
 
 - DOI of the library (all versions) added to the README and the citation file.
